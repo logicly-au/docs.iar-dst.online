@@ -28,9 +28,9 @@ If a person does present to primary care and requires Level 1 care, this care is
 
 Mental health treatment/intervention services at Level 1 include:
 
-   * Psychoeducation (written and verbal forms) and information via a GP or pharmacist for the person and their parent/caregiver.
-   * Self-guided mental health programs (which tend to be online, in books or “how to” guides or in group format) focused on promoting positive wellbeing, preventing difficulties, and acting early on signs of stress, distress or deteriorating mental health. Positive parenting programs are also included.
-   * Regular monitoring, with the capability to step up into a higher level of care if required.
+* Psychoeducation (written and verbal forms) and information via a GP or pharmacist for the person and their parent/caregiver.
+* Self-guided mental health programs (which tend to be online, in books or “how to” guides or in group format) focused on promoting positive wellbeing, preventing difficulties, and acting early on signs of stress, distress or deteriorating mental health. Positive parenting programs are also included.
+* Regular monitoring, with the capability to step up into a higher level of care if required.
 
 
 Other health services that may be required

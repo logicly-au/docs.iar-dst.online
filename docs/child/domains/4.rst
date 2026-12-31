@@ -11,9 +11,9 @@ This domain considers the extent to which other conditions contribute to (or hav
 
 Assessment of a child on this domain should consider the presence, and impact of, three possible coexisting conditions:
 
-   * Physical health conditions.
-   * Cognitive impairment, intellectual disability, developmental delay, neurological conditions, or learning and communication disorders.
-   * Substance use.
+* Physical health conditions.
+* Cognitive impairment, intellectual disability, developmental delay, neurological conditions, or learning and communication disorders.
+* Substance use.
 
 Where the child has more than one of the coexisting conditions, consider the condition which has the most impact.
 

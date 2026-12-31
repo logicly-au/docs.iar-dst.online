@@ -9,9 +9,9 @@ This domain considers functional impairment associated with or exacerbated by me
 
 Assessment of an individual on this domain should consider the impact of mental health issues on:
 
-   * Their ability to fulfil usual roles/responsibilities appropriate to their age, capability, and cultural background.
-   * Their functioning within the family or home environment, vocational or social settings, caregiving roles, and in the community.
-   * Their ability to undertake basic activities of daily living appropriate to their age and capability (e.g., self-care, mobility, toileting, nutrition, and personal hygiene).
+* Their ability to fulfil usual roles/responsibilities appropriate to their age, capability, and cultural background.
+* Their functioning within the family or home environment, vocational or social settings, caregiving roles, and in the community.
+* Their ability to undertake basic activities of daily living appropriate to their age and capability (e.g., self-care, mobility, toileting, nutrition, and personal hygiene).
 
 
 Scoring

@@ -8,9 +8,9 @@ Increasingly, individuals are experiencing and managing multi-morbidity (coexist
 
 Assessment on this domain should consider the presence, and impact of three possible co-existing conditions:
 
-   * Physical health conditions (consider all physical health issues).
-   * Cognitive impairment, intellectual disability, neurological conditions, or learning and communication disorders.
-   * Substance use.
+* Physical health conditions (consider all physical health issues).
+* Cognitive impairment, intellectual disability, neurological conditions, or learning and communication disorders.
+* Substance use.
 
 Where the older adult has more than one co-existing condition, the rating selected should be based on the condition which has the most impact.
 

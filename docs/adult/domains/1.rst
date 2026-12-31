@@ -10,10 +10,10 @@ Symptoms may be associated with distress, but this is not always the case. Sympt
 
 Assessment of an individual on this domain should consider:
 
-   * Current and past symptoms and duration.
-   * Level of distress associated with the mental health issues.
-   * Previous experience of a mental health condition.
-   * Are symptoms improving/worsening, is distress improving/worsening, and are new symptoms emerging?
+* Current and past symptoms and duration.
+* Level of distress associated with the mental health issues.
+* Previous experience of a mental health condition.
+* Are symptoms improving/worsening, is distress improving/worsening, and are new symptoms emerging?
 
 Scoring
 -------
