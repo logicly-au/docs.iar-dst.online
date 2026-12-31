@@ -2,4 +2,5 @@ sphinx
 sphinx-autobuild
 sphinx-version-warning
 sphinx_rtd_theme
+sphinx-rtd-theme-ext-color-contrast
 python-dotenv
