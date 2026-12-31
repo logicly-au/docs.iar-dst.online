@@ -55,8 +55,8 @@ Guides to rating each domain
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 * If more than one descriptor applies to the person being assessed within each domain, the descriptor with the highest rating should be selected.
 
-      * Example one: if 3-b, and 3-c apply, but 4-a is also present, the rating selected is 4.
-      * Example two: if 2-a and 2-b apply, but 3-c is also present, the rating selected is 3.
+   * Example one: if 3-b, and 3-c apply, but 4-a is also present, the rating selected is 4.
+   * Example two: if 2-a and 2-b apply, but 3-c is also present, the rating selected is 3.
 
 * Use all available information in making a rating. This should include clinical interviews and information gathered from the child, the child's family, referrers, or other informants where possible. Consider all reliable perspectives when selecting a rating (e.g., including information provided by the child, family, or referrer).
 

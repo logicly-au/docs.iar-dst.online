@@ -6,11 +6,11 @@ Overview
 
 This domain is focused on:
    
-   * Suicidality – current and past suicidal ideation, intent, planning, and attempts.
-   * Intentional, non-suicidal self-harm – current and past.
-   * Impulsive, dangerous, or risky behaviours with the potential for psychological or physical harm to self or others (consider and include risks associated with the use of alcohol and other drugs).
-   * The psychological or physical harm caused by abuse, exploitation, or neglect by others.
-   * Unintentional harm to self, arising from symptoms or self-neglect.
+* Suicidality – current and past suicidal ideation, intent, planning, and attempts.
+* Intentional, non-suicidal self-harm – current and past.
+* Impulsive, dangerous, or risky behaviours with the potential for psychological or physical harm to self or others (consider and include risks associated with the use of alcohol and other drugs).
+* The psychological or physical harm caused by abuse, exploitation, or neglect by others.
+* Unintentional harm to self, arising from symptoms or self-neglect.
 
 *The IAR for adolescents includes the* **harm from others** *in Domain 2 because there are direct implications for the intensity of mental health response an adolescent at risk of or experiencing harm from others is likely to require. Placing harm from others in another domain (e.g., Domain 6) does not carry the same weight within the logic that underpins the recommendations about a level of care. Note that the presence of external stressors (e.g., family violence) is rated at Domain 6, but the degree of harm arising from those stressors is rated separately at Domain 2.*
 
@@ -27,11 +27,11 @@ This domain is focused on:
    
    Exploring risk state through consideration of recent suicidal behaviours, current symptoms and stressors, and engagement with helping resources. Comparing the current risk state to the person’s “baseline” and “worst-point” states. Exploring the risk state includes building an understanding of the:
    
-     * Nature of the suicidal thoughts (frequency, intensity, speed of onset, persistence, intrusiveness)
-     * Perception of the future (hope, alternatives to suicide)
-     * Degree of planning
-     * Degree of preparation
-     * Ability to resist thoughts of suicide
+  * Nature of the suicidal thoughts (frequency, intensity, speed of onset, persistence, intrusiveness)
+  * Perception of the future (hope, alternatives to suicide)
+  * Degree of planning
+  * Degree of preparation
+  * Ability to resist thoughts of suicide
    
    Considering the **resources available** to the person and **foreseeable changes** that might exacerbate risk, a **suicide risk formulation may need to happen urgently**. If this is the case, refer to localised urgent assessment and care pathways.
    
@@ -76,58 +76,58 @@ Scoring
 
 **1 = Previous but no current concerns about harm**
 
-   a.	No current suicidal ideation, but the adolescent has experienced suicidal ideation, plans, or intent in the past. Demonstrates future-oriented thinking and has strong protective factors.
+a.	No current suicidal ideation, but the adolescent has experienced suicidal ideation, plans, or intent in the past. Demonstrates future-oriented thinking and has strong protective factors.
    
-   b.	Occasional non-suicidal self-injurious acts in the recent past and not requiring any medical treatment.
+b.	Occasional non-suicidal self-injurious acts in the recent past and not requiring any medical treatment.
    
-   c.	May have engaged in past behaviours that posed a risk to self or others, but no current or recent instances.
+c.	May have engaged in past behaviours that posed a risk to self or others, but no current or recent instances.
    
-   d.	Currently at low risk of harm from abuse, exploitation, or neglect by others.
+d.	Currently at low risk of harm from abuse, exploitation, or neglect by others.
    
     
 **2 = Some current concerns about harm**
 
-   a.	Current suicidal ideation, without plan or intent but may have had plans, intent, or suicide attempts in the past. Demonstrates future-orientated thinking and has strong protective factors or previous suicide attempt (longer than 12 months ago) but no current ideation, intent, or plan.
+a.	Current suicidal ideation, without plan or intent but may have had plans, intent, or suicide attempts in the past. Demonstrates future-orientated thinking and has strong protective factors or previous suicide attempt (longer than 12 months ago) but no current ideation, intent, or plan.
    
-   b.	Frequent non-suicidal self-injurious acts in the recent past that did not require any medical treatment.
+b.	Frequent non-suicidal self-injurious acts in the recent past that did not require any medical treatment.
    
-   c.	Current or recent behaviours that pose a non-life-threatening risk to self or others.
+c.	Current or recent behaviours that pose a non-life-threatening risk to self or others.
    
-   d.	Currently at some risk of harm from abuse, exploitation, or neglect by others.
+d.	Currently at some risk of harm from abuse, exploitation, or neglect by others.
    
-   e.	Intermittent lapses in self-care that may lead to harm.
-   
+e.	Intermittent lapses in self-care that may lead to harm.
+  
    
 
 **3 = Significant current concerns about harm**
 
-   a.	Current suicidal ideation with a plan, but no current intent or a strong reluctance to carry out a plan. May have a history of suicide attempts. Strong protective factors and a commitment to engage in a safety plan, including the involvement of family, significant others, or services.
+a.	Current suicidal ideation with a plan, but no current intent or a strong reluctance to carry out a plan. May have a history of suicide attempts. Strong protective factors and a commitment to engage in a safety plan, including the involvement of family, significant others, or services.
    
-   b.	Recent suicide attempt (within past 12 months) but no current ideation, intent, or plan.
+b.	Recent suicide attempt (within past 12 months) but no current ideation, intent, or plan.
    
-   c.	Frequent non-suicidal self-injurious acts in the recent past and requiring medical treatment.
+c.	Frequent non-suicidal self-injurious acts in the recent past and requiring medical treatment.
+  
+d.	Recent or current impulsive, dangerous, or risky behaviours that pose a risk of harm to self or others, or that have had or are likely to have a serious negative impact.
    
-   d.	Recent or current impulsive, dangerous, or risky behaviours that pose a risk of harm to self or others, or that have had or are likely to have a serious negative impact.
+e.	Serious medical risks and/or complications associated with a mental illness.
    
-   e.	Serious medical risks and/or complications associated with a mental illness.
+f.	Significant risk of, or recent experience of, abuse, exploitation, or neglect by others.
    
-   f.	Significant risk of, or recent experience of, abuse, exploitation, or neglect by others.
-   
-   g.	Clearly compromised self-care ability that is ongoing to the extent that indirect or unintentional harm to self is likely.
+g.	Clearly compromised self-care ability that is ongoing to the extent that indirect or unintentional harm to self is likely.
    
    
 **4 = Very significant current concerns about harm***
 
-    a.	Current suicidal ideation with intent, typically with a plan and means to carry out the plan or history of previous suicide attempt. Few or no protective factors. Limited or no future-orientated thinking.
+a.	Current suicidal ideation with intent, typically with a plan and means to carry out the plan or history of previous suicide attempt. Few or no protective factors. Limited or no future-orientated thinking.
     
-    b.	History of life-threatening self-injurious acts that are prominent in the current presentation.
+b.	History of life-threatening self-injurious acts that are prominent in the current presentation.
     
-    c.	There is evidence of current severe symptoms (e.g., hallucinations, avoidant behaviour, paranoia, disordered thinking, delusions, impulsivity) with behaviour that is likely to present an imminent or unpredictable danger to self or others.
+c.	There is evidence of current severe symptoms (e.g., hallucinations, avoidant behaviour, paranoia, disordered thinking, delusions, impulsivity) with behaviour that is likely to present an imminent or unpredictable danger to self or others.
     
-    d.	Extremely compromised self-care ability to the extent that there is a real and present danger of the adolescent experiencing harm related to these deficits.
+d.	Extremely compromised self-care ability to the extent that there is a real and present danger of the adolescent experiencing harm related to these deficits.
     
-    e.	Life-threatening medical risks and/or complications associated with a mental illness.
+e.	Life-threatening medical risks and/or complications associated with a mental illness.
     
-    f.	Other signs or indicators of imminent risk of serious harm to themselves or others.
+f.	Other signs or indicators of imminent risk of serious harm to themselves or others.
     
 

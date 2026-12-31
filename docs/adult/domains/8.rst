@@ -8,8 +8,8 @@ This domain considers the person's capacity and willingness to engage in or acce
 
 Assessment of an individual on this domain should include the persons:
 
-   * Ability and capacity to manage the condition.
-   * Motivation to access necessary supports (critical if considering self-management options).
+* Ability and capacity to manage the condition.
+* Motivation to access necessary supports (critical if considering self-management options).
 
 Some people may not have the agency or resources required to seek and access services and support independently of a support person, caregiver, or family member. Subsequently, the initial assessment and referral process needs to include support people, caregivers, and family members in discussions and decision-making where appropriate.
 
@@ -30,9 +30,9 @@ Some people may not have the agency or resources required to seek and access ser
    
    5.	Discuss and document the next steps determined in collaboration with the person. The next steps might include:
 
-       * Continue existing service arrangements
-       * Build-in additional supports
-       * Initiate a referral to a different level of care
+    * Continue existing service arrangements
+    * Build-in additional supports
+    * Initiate a referral to a different level of care
    
 
 Scoring

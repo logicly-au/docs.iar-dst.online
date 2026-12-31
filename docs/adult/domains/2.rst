@@ -6,11 +6,11 @@ Overview
 
 This domain is focused on:
 
-   * Suicidality – current and past suicidal ideation, intent, planning, and attempts.
-   * Intentional, non-suicidal self-harm – current and past.
-   * Impulsive, dangerous, or risky behaviours with the potential for psychological or physical harm to self or others (consider and include risks associated with the use of alcohol and other drugs).
-   * The psychological or physical harm caused by abuse, exploitation, or neglect by others.
-   * Unintentional harm to self, arising from symptoms or self-neglect.
+* Suicidality – current and past suicidal ideation, intent, planning, and attempts.
+* Intentional, non-suicidal self-harm – current and past.
+* Impulsive, dangerous, or risky behaviours with the potential for psychological or physical harm to self or others (consider and include risks associated with the use of alcohol and other drugs).
+* The psychological or physical harm caused by abuse, exploitation, or neglect by others.
+* Unintentional harm to self, arising from symptoms or self-neglect.
 
 *The IAR for adults includes the harm from others in domain 2 because there are direct implications for the intensity of a mental health response a person at risk of or experiencing harm from others is likely to require. Placing harm from others in another domain (e.g., domain 6) does not carry the same weight within the logic that underpins the recommendations about a level of care. Note that the presence of external stressors (e.g., family violence) is rated at domain 6, but the degree of harm arising from those stressors is rated separately at domain 2.*
 
@@ -26,11 +26,11 @@ This domain is focused on:
 
    Exploring risk state by considering recent suicidal behaviours, current symptoms and stressors, and engagement with helping resources. Comparing the current risk state to the person’s “baseline” and “worst-point” states. Exploring the risk state includes building an understanding of the:
 
-      * Nature of the suicidal thoughts (frequency, intensity, speed of onset, persistence, intrusiveness)
-      * Perception of the future (hope, alternatives to suicide)
-      * Degree of planning
-      * Degree of preparation
-      * Ability to resist thoughts of suicide
+   * Nature of the suicidal thoughts (frequency, intensity, speed of onset, persistence, intrusiveness)
+   * Perception of the future (hope, alternatives to suicide)
+   * Degree of planning
+   * Degree of preparation
+   * Ability to resist thoughts of suicide
 
    Considering the **resources available** to the person and **foreseeable changes** that might exacerbate risk, a **suicide risk formulation may need to happen urgently**. If this is the case, refer to localised urgent assessment and care pathways.
    

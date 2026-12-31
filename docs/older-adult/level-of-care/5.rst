@@ -27,12 +27,12 @@ Support services
 
 Additional services are likely to be needed and may include:
 
-   * Specific community, social, leisure, and recreational supports aimed at addressing factors that may be contributing to the onset or maintenance of the persons mental health symptoms or distress or that the person may experience difficulty with due to their mental health, such services to help people manage daily activities, rebuild, and maintain connections, build social skills and participate in education and employment.
-   * Accommodations and supports to minimise impacts of mental health symptoms and psychological distress on functioning and/or to reduce impacts of stressors that may exacerbate symptoms or distress, including supports or accommodations at school or work.
-   * Supports targeting situational stressors, such as housing, legal support, financial support, relationship counselling, parental/family focused education and support, and support for grief and loss.
-   * Formal and informal individual and group peer support for the person or their parent/caregiver (including online peer support forums and chats).
-   * Services and support focussed on connections with community and culture.
-   * Care coordination services, service navigation, and advocacy.
+* Specific community, social, leisure, and recreational supports aimed at addressing factors that may be contributing to the onset or maintenance of the persons mental health symptoms or distress or that the person may experience difficulty with due to their mental health, such services to help people manage daily activities, rebuild, and maintain connections, build social skills and participate in education and employment.
+* Accommodations and supports to minimise impacts of mental health symptoms and psychological distress on functioning and/or to reduce impacts of stressors that may exacerbate symptoms or distress, including supports or accommodations at school or work.
+* Supports targeting situational stressors, such as housing, legal support, financial support, relationship counselling, parental/family focused education and support, and support for grief and loss.
+* Formal and informal individual and group peer support for the person or their parent/caregiver (including online peer support forums and chats).
+* Services and support focussed on connections with community and culture.
+* Care coordination services, service navigation, and advocacy.
 
 
 Referral criteria
@@ -40,6 +40,6 @@ Referral criteria
 
 A person requiring this level of care usually has severe or very severe mental health symptoms, with associated behaviours that are likely to present an imminent or unpredictable danger to self or others and severe problems in functioning across multiple or most everyday roles (work, education, parenting, volunteering), or is experiencing:
 
-   * Very significant concerns about suicide, self-harm, or engagement in high-risk behaviours or activities.
-   * Very significant concerns about harm to others.
-   * Extremely compromised self-care ability to the extent that there is a real and present danger of the person experiencing harm related to these deficits. 
+* Very significant concerns about suicide, self-harm, or engagement in high-risk behaviours or activities.
+* Very significant concerns about harm to others.
+* Extremely compromised self-care ability to the extent that there is a real and present danger of the person experiencing harm related to these deficits. 

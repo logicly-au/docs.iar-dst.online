@@ -6,9 +6,9 @@ The initial assessment domains
 
 The initial assessment process recommended in this Guidance identifies eight domains domains that should be explored in assessment and considered when determining the next steps in a referral process for an adolescent who presents to primary care with a mental health need. The eight domains fall into two categories:
 
-   * *Primary Assessment Domains (Domains 1 to 4)*: These domains cover symptom severity and distress, harm, functioning and impact of co-existing conditions. Primary Assessment Domains represent the basic areas for an initial assessment that have direct implications for decisions about the selection of a level of care.
+* *Primary Assessment Domains (Domains 1 to 4)*: These domains cover symptom severity and distress, harm, functioning and impact of co-existing conditions. Primary Assessment Domains represent the basic areas for an initial assessment that have direct implications for decisions about the selection of a level of care.
 
-   * *Contextual Domains (Domains 5 to 8)*: These domains cover service use and response history, social and environmental stressors, family and other supports, and engagement and motivation. Assessment on these domains provides essential context to moderate decisions indicated by the primary domains.
+* *Contextual Domains (Domains 5 to 8)*: These domains cover service use and response history, social and environmental stressors, family and other supports, and engagement and motivation. Assessment on these domains provides essential context to moderate decisions indicated by the primary domains.
 
 Initial assessment should consider the person’s current situation on all 8 domains. Each domain looks at specific factors relevant to making decisions about a level of care that is most likely suitable for the person’s mental health treatment needs. The selection of the domains, and factors covered in each domain, aims to capture a limited number of key areas that a clinician would consider when determining the most appropriate services for an adolescent needing referral for mental healthcare. 
 
@@ -57,8 +57,8 @@ Guides to rating each domain
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 * If more than one descriptor applies to the person being assessed within each domain, the descriptor with the highest rating should be selected.
 
-      * Example one: if 3-b, and 3-c apply, but 4-a is also present, the rating selected is 4.
-      * Example two: if 2-a and 2-b apply, but 3-c is also present, the rating selected is 3.
+   * Example one: if 3-b, and 3-c apply, but 4-a is also present, the rating selected is 4.
+   * Example two: if 2-a and 2-b apply, but 3-c is also present, the rating selected is 3.
 
 * Use all available information in making a rating. This should include clinical interviews and information gathered from the person, the person’s family, referrers, or other informants where possible. Consider all reliable perspectives when selecting a rating (e.g., including information provided by the person, family, or referrer).
 

@@ -9,9 +9,9 @@ Increasingly, individuals are experiencing and managing multi-morbidity (coexist
 
 Assessment on this domain should consider the presence and impact of the following co-existing conditions:
 
-   * Physical health conditions (consider all physical health issues).
-   * Cognitive impairment, intellectual disability, neurological conditions, or learning and communication disorders.
-   * Substance use.
+* Physical health conditions (consider all physical health issues).
+* Cognitive impairment, intellectual disability, neurological conditions, or learning and communication disorders.
+* Substance use.
 
 Where the person has more than one of the coexisting conditions, consider the condition which has the most impact.
 

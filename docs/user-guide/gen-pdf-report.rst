@@ -36,24 +36,24 @@ Step 2 - Provide details
 
 The Generate Report form is split into 4 sections:
   
-   * :ref:`Patient Details<patient-details>`
+* :ref:`Patient Details<patient-details>`
 
-   * :ref:`Level of Care<level-of-care>`
+* :ref:`Level of Care<level-of-care>`
 
-   * :ref:`Rating<rating>`
+* :ref:`Rating<rating>`
 
-   * :ref:`Practitioner Notes<prac-notes>`
+* :ref:`Practitioner Notes<prac-notes>`
 
 
 .. _patient-details:
 
 **1. Patient Details** - this sections contains the following fields, all of which are mandatory:
 
-      * Patient Name
-      * Patient Unique Identifier
-      * Patient Date of Birth
-      * Practitioner's Name
-      * Date and time rating was generated (*system generated*)
+* Patient Name
+* Patient Unique Identifier
+* Patient Date of Birth
+* Practitioner's Name
+* Date and time rating was generated (*system generated*)
 
   .. image:: img/iar_dst_patient_details.png
       :alt: Example patient details section
@@ -64,8 +64,8 @@ The Generate Report form is split into 4 sections:
 
 **2. Level of Care** - this sections contains the following:
 
-      * The DST-derivied level of care
-      * Option to define the Practitioner's recommended Level of Care
+* The DST-derivied level of care
+* Option to define the Practitioner's recommended Level of Care
 
   .. image:: img/iar_dst_level_of_care.png
       :alt: Example of level of care section
@@ -97,8 +97,8 @@ The practitioner can change the **Practitioner recommended Level of Care**  if t
 
 **3. Rating** - this sections contains the following static information:
 
-      * Primary Assessment Domains scores
-      * Contextual Domains scores
+* Primary Assessment Domains scores
+* Contextual Domains scores
 
   .. image:: img/iar_dst_rating.png
       :alt: Example of ratings section
